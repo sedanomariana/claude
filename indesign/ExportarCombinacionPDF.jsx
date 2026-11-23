@@ -59,7 +59,7 @@
 
     var g1 = w.add("group"); g1.add("statictext", undefined, "Campo 1 (siglas):");
     var dd1 = g1.add("dropdownlist", undefined, fieldChoices);
-    dd1.selection = guessField(headers, ["siglas", "iniciales", "sigla"]) + 1;
+    dd1.selection = guessField(headers, ["initials", "siglas", "iniciales", "sigla", "initial"]) + 1;
 
     var g2 = w.add("group"); g2.add("statictext", undefined, "Campo 2 (opcional):");
     var dd2 = g2.add("dropdownlist", undefined, fieldChoices);
